@@ -1,0 +1,49 @@
+2026/07/06-11:49:09.375 27f4 Reusing MANIFEST D:\HMS-HUB\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-006634
+2026/07/06-11:49:09.377 27f4 Recovering log #7873
+2026/07/06-11:49:09.444 27f4 Reusing old log D:\HMS-HUB\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/007873.log 
+2026/07/06-11:49:28.238 2e18 Level-0 table #7890: started
+2026/07/06-11:49:28.307 2e18 Level-0 table #7890: 1265546 bytes OK
+2026/07/06-11:49:28.311 2e18 Delete type=0 #7873
+2026/07/06-11:49:28.436 2e18 Compacting 1@0 + 1@1 files
+2026/07/06-11:49:28.570 2e18 Generated table #7891@0: 26043 keys, 663955 bytes
+2026/07/06-11:49:28.587 2e18 Generated table #7892@0: 1693 keys, 51036 bytes
+2026/07/06-11:49:28.587 2e18 Compacted 1@0 + 1@1 files => 714991 bytes
+2026/07/06-11:49:28.590 2e18 compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/07/06-11:49:28.814 2fa8 Compacting 1@1 + 10@2 files
+2026/07/06-11:49:29.226 2fa8 Generated table #7893@1: 88832 keys, 2239699 bytes
+2026/07/06-11:49:29.551 2fa8 Generated table #7894@1: 96786 keys, 2247749 bytes
+2026/07/06-11:49:29.913 2fa8 Generated table #7895@1: 101479 keys, 2254084 bytes
+2026/07/06-11:49:30.119 2fa8 Generated table #7896@1: 29544 keys, 2508576 bytes
+2026/07/06-11:49:30.477 2fa8 Generated table #7897@1: 60907 keys, 2224384 bytes
+2026/07/06-11:49:30.776 2fa8 Generated table #7898@1: 32363 keys, 2187671 bytes
+2026/07/06-11:49:30.862 2fa8 Generated table #7899@1: 1508 keys, 2138554 bytes
+2026/07/06-11:49:31.043 2fa8 Generated table #7900@1: 18275 keys, 2222723 bytes
+2026/07/06-11:49:31.300 2fa8 Generated table #7901@1: 25415 keys, 2261827 bytes
+2026/07/06-11:49:31.410 2fa8 Generated table #7902@1: 16893 keys, 1824243 bytes
+2026/07/06-11:49:31.410 2fa8 Compacted 1@1 + 10@2 files => 22109510 bytes
+2026/07/06-11:49:31.413 2fa8 compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/07/06-11:49:31.414 2fa8 Delete type=2 #7878
+2026/07/06-11:49:31.415 2fa8 Delete type=2 #7890
+2026/07/06-11:50:16.953 27f4 Compacting 1@1 + 4@2 files
+2026/07/06-11:50:17.046 27f4 Generated table #7903@1: 5391 keys, 2127707 bytes
+2026/07/06-11:50:17.240 27f4 Generated table #7904@1: 73838 keys, 2216337 bytes
+2026/07/06-11:50:17.429 27f4 Generated table #7905@1: 80104 keys, 2230135 bytes
+2026/07/06-11:50:17.455 27f4 Generated table #7906@1: 3464 keys, 433803 bytes
+2026/07/06-11:50:17.455 27f4 Compacted 1@1 + 4@2 files => 7007982 bytes
+2026/07/06-11:50:17.457 27f4 compacted to: files[ 0 0 16 0 0 0 0 ]
+2026/07/06-11:50:17.458 27f4 Delete type=2 #7869
+2026/07/06-11:50:17.458 27f4 Delete type=2 #7871
+2026/07/06-11:50:17.458 27f4 Delete type=2 #7872
+2026/07/06-11:50:17.458 27f4 Delete type=2 #7875
+2026/07/06-11:50:17.458 27f4 Delete type=2 #7876
+2026/07/06-11:50:17.459 27f4 Delete type=2 #7879
+2026/07/06-11:50:17.459 27f4 Delete type=2 #7880
+2026/07/06-11:50:17.459 27f4 Delete type=2 #7881
+2026/07/06-11:50:17.459 27f4 Delete type=2 #7882
+2026/07/06-11:50:17.460 27f4 Delete type=2 #7883
+2026/07/06-11:50:17.460 27f4 Delete type=2 #7884
+2026/07/06-11:50:17.460 27f4 Delete type=2 #7885
+2026/07/06-11:50:17.460 27f4 Delete type=2 #7886
+2026/07/06-11:50:17.461 27f4 Delete type=2 #7887
+2026/07/06-11:50:17.461 27f4 Delete type=2 #7891
+2026/07/06-11:50:17.461 27f4 Delete type=2 #7892
